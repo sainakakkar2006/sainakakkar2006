@@ -20,8 +20,8 @@ Most of my projects are about the moment the tool itself goes wrong. A secret sc
       <sub>Scans MCP server manifests for tool poisoning, over-broad scopes and exfiltration paths before an agent trusts them.</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/sainakakkar2006/security-code-checker"><img src="assets/card-security-code-checker.svg" alt="security-code-checker warning for a SQL injection on line 8, with a plain English fix" width="100%"></a>
-      <br><b><a href="https://github.com/sainakakkar2006/security-code-checker">security-code-checker</a></b><br>
+      <a href="https://github.com/sainakakkar2006/pysast"><img src="assets/card-pysast.svg" alt="PySAST warning for a SQL injection on line 8, with a plain English fix" width="100%"></a>
+      <br><b><a href="https://github.com/sainakakkar2006/pysast">PySAST</a></b><br>
       <sub>Static analyzer that explains security mistakes to beginner programmers. Built in a CSC 400 independent study, now being adopted into Cal Poly's core curriculum.</sub>
     </td>
   </tr>
