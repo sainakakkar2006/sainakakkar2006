@@ -44,8 +44,8 @@ Most of my projects are about the moment the tool itself goes wrong. A secret sc
       <sub>Crisis-safety and California SB 243 compliance API for AI chat apps.</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/sainakakkar2006/researchpilot"><img src="assets/card-researchpilot.svg" alt="researchpilot trace: the fact-checker flags an unsupported claim, the agent re-researches, then accepts it" width="100%"></a>
-      <br><b><a href="https://github.com/sainakakkar2006/researchpilot">researchpilot</a></b><br>
+      <a href="https://github.com/sainakakkar2006/verisearch"><img src="assets/card-verisearch.svg" alt="VeriSearch trace: the fact-checker flags an unsupported claim, the agent re-researches, then accepts it" width="100%"></a>
+      <br><b><a href="https://github.com/sainakakkar2006/verisearch">VeriSearch</a></b><br>
       <sub>Four-agent research pipeline on Gemini. A critic agent flags unsupported claims, and the code decides when to retry.</sub>
     </td>
   </tr>
