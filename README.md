@@ -51,7 +51,7 @@ Most of my projects are about the moment the tool itself goes wrong. A secret sc
   </tr>
 </table>
 
-Also: [ai-code-eval-harness](https://github.com/sainakakkar2006/ai-code-eval-harness) grades LLM-written code. Each submission runs in its own temp folder and subprocess with a timeout, and the report says which pytest test failed.
+Also: [ai-code-eval-harness](https://github.com/sainakakkar2006/ai-code-eval-harness) grades Python submissions. Each one runs in its own temp folder and subprocess with a timeout, and the report gives pass, fail, error and skip counts from pytest.
 
 ## Open source
 
