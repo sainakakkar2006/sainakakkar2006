@@ -53,6 +53,24 @@ Most of my projects are about the moment the tool itself goes wrong. A secret sc
 
 Also: [ai-code-eval-harness](https://github.com/sainakakkar2006/ai-code-eval-harness) grades LLM-written code. Each submission runs in its own temp folder and subprocess with a timeout, and the report says which pytest test failed.
 
+## Open source
+
+Merged:
+
+- [microsoft/PyRIT #4843](https://github.com/microsoft/PyRIT/pull/4843): the credential leak scorer now detects credential labels written in quotes.
+- [Samsung/CredSweeper #1049](https://github.com/Samsung/CredSweeper/pull/1049): fixed the GitHub token checksum check for checksums with leading zeros.
+- [bytedance/deer-flow #9156](https://github.com/bytedance/deer-flow/pull/9156): card numbers written in 4-6-5 and 4-6-4 groups are now redacted.
+- [awslabs/mcp #5250](https://github.com/awslabs/mcp/pull/5250): the document loader server rejects files that do not match the `file_type` asked for.
+- [postmanlabs/httpbin #771](https://github.com/postmanlabs/httpbin/pull/771): `/range` returns a 400 on a bad duration and caps it at 10 seconds.
+- [CrowdStrike/falconpy #1542](https://github.com/CrowdStrike/falconpy/pull/1542), [IBM/py-to-proto #78](https://github.com/IBM/py-to-proto/pull/78), [wwgrainger/tritonserver-buildkit #14](https://github.com/wwgrainger/tritonserver-buildkit/pull/14).
+
+In review at Meta PurpleLlama, Cisco mcp-scanner and skill-scanner, Semgrep rules and AWS MCP servers.
+
+## Building now
+
+- [contextcanary](https://github.com/sainakakkar2006/contextcanary): checks what desktop AI apps send against what their privacy docs promise, using fake canary values.
+- [mcp-server-security-regressions](https://github.com/sainakakkar2006/mcp-server-security-regressions): tests that the disclosed security fixes in the MCP reference servers still hold.
+
 ## Experience
 
 - **Student Assistant, Cal Poly ITS Infrastructure Operations** (2026 to now). I sanitize Wi-Fi access points before they are surplused and audit Ethernet port settings across campus.
